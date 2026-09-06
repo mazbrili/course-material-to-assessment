@@ -1,0 +1,4 @@
+interface:
+  display_name: "课程资料转知识点与测评"
+  short_description: "将课程资料结构化为知识点、学习活动、题库与可量化测评方案"
+  default_prompt: "Use -material-to-assessment to turn course materials into knowledge units and assessments."
