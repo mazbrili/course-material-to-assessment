@@ -1,73 +1,71 @@
-# 课程资料转知识点与测评输出模板
+# Templat untuk Mengonversi Materi Kursus menjadi Poin Pengetahuan dan Penilaian
 
-## 1. 执行摘要
+## 1. Ringkasan Eksekutif
 
-- 目标：
-- 当前事实：
-- 关键假设：
-- 推荐路径：
-- 预期结果：
-- 不在本次范围：
+- Tujuan:
+- Fakta Saat Ini:
+- Asumsi Utama:
+- Pendekatan yang Direkomendasikan:
+- Hasil yang Diharapkan:
+- Di Luar Cakupan:
 
-## 2. 核心方案
+## 2. Solusi Inti
 
-### 知识地图
+### Peta Pengetahuan (Knowledge Map)
 
-- 结论：
-- 依据：
-- 执行动作：
-- 验收标准：
-- 风险与备选：
+- Kesimpulan:
+- Dasar Pemikiran:
+- Tindakan yang Harus Dilakukan:
+- Kriteria Penerimaan:
+- Risiko & Rencana Kontingensi:
 
-### 课程大纲
+### Kerangka Kursus (Course Outline)
 
-- 结论：
-- 依据：
-- 执行动作：
-- 验收标准：
-- 风险与备选：
+- Kesimpulan:
+- Dasar Pemikiran:
+- Tindakan yang Harus Dilakukan:
+- Kriteria Penerimaan:
+- Risiko & Rencana Kontingensi:
 
-### 教学活动设计
+### Rancangan Aktivitas Pembelajaran
 
-- 结论：
-- 依据：
-- 执行动作：
-- 验收标准：
-- 风险与备选：
+- Kesimpulan:
+- Dasar Pemikiran:
+- Tindakan yang Harus Dilakukan:
+- Kriteria Penerimaan:
+- Risiko & Rencana Kontingensi:
 
-### 分层题库与解析
+### Bank Soal Berjenjang & Penjelasan
 
-- 结论：
-- 依据：
-- 执行动作：
-- 验收标准：
-- 风险与备选：
+- Kesimpulan:
+- Dasar Pemikiran:
+- Tindakan yang Harus Dilakukan:
+- Kriteria Penerimaan:
+- Risiko & Rencana Kontingensi:
 
-### 项目评分规准
+### Rubrik Proyek
 
-- 结论：
-- 依据：
-- 执行动作：
-- 验收标准：
-- 风险与备选：
+- Kesimpulan:
+- Dasar Pemikiran:
+- Tindakan yang Harus Dilakukan:
+- Kriteria Penerimaan:
+- Risiko & Rencana Kontingensi:
 
-### 效果评估计划
+### Rencana Evaluasi Efektivitas
 
-- 结论：
-- 依据：
-- 执行动作：
-- 验收标准：
-- 风险与备选：
+- Kesimpulan:
+- Dasar Pemikiran:
+- Tindakan yang Harus Dilakukan:
+- Kriteria Penerimaan:
+- Risiko & Rencana Kontingensi:
 
+## 3. Rencana Tindakan
 
-## 3. 行动计划
-
-| 优先级 | 动作 | 负责人 | 输入/依赖 | 截止时间 | 验收标准 |
+| Prioritas | Tindakan | Penanggung Jawab | Input/Ketergantungan | Tenggat Waktu | Kriteria Penerimaan |
 |---|---|---|---|---|---|
 | P0 |  |  |  |  |  |
 | P1 |  |  |  |  |  |
 
-## 4. 待确认事项
+## 4. Poin untuk Klarifikasi
 
-只保留会改变范围、成本、风险或交付结果的问题。
-
+Cantumkan hanya masalah-masalah yang dapat mengubah cakupan, biaya, risiko, atau hasil akhir (deliverables).
