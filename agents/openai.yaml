@@ -1,4 +1,4 @@
 interface:
-  display_name: "课程资料转知识点与测评"
-  short_description: "将课程资料结构化为知识点、学习活动、题库与可量化测评方案"
+  nama_tampilan: "Mengonversi Materi Kursus menjadi Poin Pengetahuan dan Penilaian"
+  deskripsi_singkat: "Menyusun materi kursus ke dalam poin-poin pengetahuan, aktivitas pembelajaran, bank soal, serta rencana penilaian yang dapat diukur."
   default_prompt: "Use -material-to-assessment to turn course materials into knowledge units and assessments."
