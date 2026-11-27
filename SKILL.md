@@ -1,72 +1,67 @@
 ---
 name: course-material-to-assessment
-display_name: 课程资料转知识点与测评
+display_name: Materi Kursus menjadi Pengetahuan & Penilaian
 display_name_en: Course Material to Knowledge & Assessment
-description: 当用户需要把教材、课件、制度或业务资料转化为知识地图、课程大纲、实训活动、分层题库、评分规准和学习效果评估时使用。
-description_zh: 从真实岗位任务反推课程内容和测评证据，避免只整理摘要却无法形成能力。
-description_en: Course Material to Knowledge & Assessment workflow with actionable, evidence-based deliverables.
-category: 教育培训
+description: Digunakan saat mengonversi buku teks, perangkat kursus, kebijakan organisasi, atau dokumentasi operasional menjadi peta pengetahuan, silabus kursus, aktivitas pelatihan praktis, bank soal berjenjang, rubrik, dan penilaian hasil pembelajaran.
+description_zh: Menurunkan konten kursus dan bukti penilaian dengan bekerja mundur dari tugas pekerjaan yang nyata, memastikan bahwa proses tersebut membangun kompetensi yang sesungguhnya, bukan sekadar merangkum informasi.
+description_en: Alur kerja untuk mengubah materi kursus menjadi struktur pengetahuan dan penilaian, yang menghasilkan luaran berbasis bukti yang dapat ditindaklanjuti.
+category: Pendidikan & Pelatihan
 version: 1.0.0
-author: 珠海横琴来一桔文化科技有限公司
+author: Zhuhai Hengqin Laiyiju Culture Technology Co., Ltd.
 ---
 
-# 课程资料转知识点与测评
+# Materi Kursus menjadi Pengetahuan & Penilaian
 
-## 目标
+## Tujuan
 
-从真实岗位任务反推课程内容和测评证据，避免只整理摘要却无法形成能力。默认先输出结论、关键假设和下一步，不把未经验证的判断描述成事实。
+Menurunkan konten kursus dan bukti penilaian dengan bekerja mundur dari tugas pekerjaan yang nyata, memastikan bahwa proses tersebut membangun kompetensi yang sesungguhnya, bukan sekadar merangkum informasi. Prioritaskan penyajian kesimpulan, asumsi utama, dan langkah selanjutnya; jangan menyajikan penilaian yang belum terverifikasi sebagai fakta yang sudah mapan.
 
-## 适用输入
+## Input yang Diperlukan
 
-- 原始资料与适用版本；
-- 学习对象、岗位场景和先修水平；
-- 培训时长、交付形式和结业标准；
+- Materi sumber beserta versi yang relevan;
+- Target peserta, konteks pekerjaan, serta tingkat pengetahuan/keterampilan prasyarat;
+- Durasi pelatihan, format penyampaian, dan kriteria penyelesaian.
 
-若资料不足，最多追问 3 个影响方案方向的问题；用户暂时不能补充时，明确假设并继续。
+Jika informasi yang diberikan tidak mencukupi, ajukan maksimal tiga pertanyaan terarah untuk memperjelas arah solusi. Jika pengguna belum dapat memberikan detail lebih lanjut saat ini, nyatakan asumsi-asumsi dasar yang digunakan dengan jelas, lalu lanjutkan prosesnya.
 
-## 工作流程
+## Alur Kerja
 
-### 1. 定义结业后可观察、可评价的工作表现
+### 1. Menetapkan Kinerja Pekerjaan yang Dapat Diamati dan Dievaluasi Setelah Penyelesaian
 
-记录事实、假设、决策依据和完成标准；需要数据时说明口径、来源与时效。
+Dokumentasikan fakta, asumsi, dasar pemikiran di balik keputusan, serta kriteria penyelesaian. Jika data diperlukan, tentukan definisi, sumber, dan tingkat kemutakhiran (aktualitas) informasi tersebut.
 
-### 2. 提取概念、程序、判断规则、易错点和先修关系
+### 2. Mengekstrak Konsep, Prosedur, Aturan Pengambilan Keputusan, Kesalahan Umum, dan Hubungan Prasyarat
 
-记录事实、假设、决策依据和完成标准；需要数据时说明口径、来源与时效。
+Dokumentasikan fakta, asumsi, dasar pemikiran di balik keputusan, serta kriteria penyelesaian. Jika data diperlukan, tentukan definisi, sumber, dan tingkat kemutakhiran (aktualitas) informasi tersebut. ### 3. Kembangkan Peta Pengetahuan (Knowledge Map) yang Menunjukkan Tingkat Kepentingan dan Tingkat Kognitif
 
-### 3. 建立知识地图并标注重要度与认知层级
+Dokumentasikan fakta, asumsi, dasar pemikiran di balik keputusan, dan kriteria penyelesaian. Jika data diperlukan, tentukan definisi, sumber, dan tingkat kemutakhiran (ketepatan waktu) informasi tersebut. ### 4. Rancang aktivitas untuk instruksi, demonstrasi, praktik, umpan balik, dan penerapan di tempat kerja
 
-记录事实、假设、决策依据和完成标准；需要数据时说明口径、来源与时效。
+Dokumentasikan fakta, asumsi, dasar pemikiran di balik keputusan, dan kriteria penyelesaian; tentukan definisi, sumber, dan tingkat kemutakhiran data yang digunakan.
 
-### 4. 设计讲解、示范、练习、反馈和岗位迁移活动
+### 5. Kembangkan pertanyaan objektif, pertanyaan berbasis skenario, tugas praktis, dan penjelasan jawaban
 
-记录事实、假设、决策依据和完成标准；需要数据时说明口径、来源与时效。
+Dokumentasikan fakta, asumsi, dasar pemikiran di balik keputusan, dan kriteria penyelesaian; tentukan definisi, sumber, dan tingkat kemutakhiran data yang digunakan.
 
-### 5. 生成客观题、情境题、操作题及答案解析
+### 6. Validasi hasil pembelajaran menggunakan rubrik, penilaian awal/akhir (pre/post-assessment), dan observasi perilaku pasca-pelatihan
 
-记录事实、假设、决策依据和完成标准；需要数据时说明口径、来源与时效。
+Dokumentasikan fakta, asumsi, dasar pemikiran di balik keputusan, dan kriteria penyelesaian; tentukan definisi, sumber, dan tingkat kemutakhiran data yang digunakan.
 
-### 6. 用评分规准、前后测和训后行为验证学习效果
+## Hasil Kerja (Deliverables) Standar
 
-记录事实、假设、决策依据和完成标准；需要数据时说明口径、来源与时效。
+1. Peta pengetahuan (knowledge map);
+2. Silabus kursus;
+3. Rancangan aktivitas instruksional;
+4. Bank soal berjenjang beserta penjelasannya;
+5. Rubrik proyek;
+6. Rencana evaluasi efektivitas.
 
-## 默认交付物
+Untuk templat terperinci, silakan merujuk ke [references/output-template.md](references/output-template.md).
 
-1. 知识地图；
-2. 课程大纲；
-3. 教学活动设计；
-4. 分层题库与解析；
-5. 项目评分规准；
-6. 效果评估计划；
+## Kualitas dan Keamanan
 
-详细模板见 [references/output-template.md](references/output-template.md)。
-
-## 质量与安全
-
-- 输出必须具体到对象、动作、负责人、节奏或验收标准，避免空泛口号；
-- 区分事实、推断和建议，数字或案例缺乏依据时明确标注；
-- 对价格、法律、政策、接口和平台能力使用当前官方资料核验；
-- 不索取密码、密钥或未脱敏个人数据；
-- 涉及对外发布、付款、删除、生产系统修改或高风险自动化时，先取得明确确认；
-- 完成前按“完整性、可执行性、可验证性、风险边界”自检。
-
+- Hasil kerja harus spesifik—menetapkan target, tindakan, pihak yang bertanggung jawab, linimasa, atau kriteria penerimaan—guna menghindari slogan yang samar.
+- Bedakan antara fakta, inferensi, dan rekomendasi; tandai dengan jelas angka atau studi kasus yang tidak memiliki bukti pendukung.
+- Verifikasi informasi terkait harga, aspek hukum, kebijakan, antarmuka sistem, dan kapabilitas platform dengan merujuk pada dokumentasi resmi terkini.
+- Jangan meminta kata sandi, kunci enkripsi, atau data pribadi yang tidak disamarkan (unmasked).
+- Dapatkan konfirmasi eksplisit sebelum melakukan publikasi eksternal, pembayaran, penghapusan data, modifikasi pada sistem produksi, atau penerapan proses otomatis berisiko tinggi.
+- Sebelum penyelesaian, lakukan pemeriksaan mandiri berdasarkan kriteria berikut: kelengkapan, dapat dieksekusi, dapat diverifikasi, dan batasan risiko.
